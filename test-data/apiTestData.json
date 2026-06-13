@@ -1,0 +1,9 @@
+{
+  "invalidAccountId": 88273,
+  "invalidCustomerId": 76543,
+  "emptyCredentials": {
+    "emptyUsername": "",
+    "wrongPassword": "randomPassword123",
+    "emptyPassword": ""
+  }
+}

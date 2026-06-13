@@ -1,0 +1,13 @@
+{
+  "transfer": {
+    "valid": {
+      "amount": "250.00"
+    },
+    "invalid": {
+      "amount": "-100.00"
+    },
+    "empty": {
+      "amount": ""
+    }
+  }
+}

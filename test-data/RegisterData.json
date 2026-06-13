@@ -1,0 +1,32 @@
+{
+  "ValidData": {
+    "firstName": "Vihaan",
+    "lastName": "Mehta",
+    "address": "JECRC University",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "zipCode": "302022",
+    "phoneNumber": "9123456789",
+    "ssn": "987-65-4321",
+    "username": "vihaan.mehta01",
+    "password": "Test@12345",
+    "confirmPassword": "Test@12345"
+  },
+  "InvalidData": {
+    "username": "randomUser123",
+    "password": "randomPassword123"
+  },
+  "MismatchPassword": {
+    "firstName": "Vihaan",
+    "lastName": "Mehta",
+    "address": "JECRC University",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "zipCode": "302022",
+    "phoneNumber": "9123456789",
+    "ssn": "987-65-4321",
+    "username": "vihaan.mehta01",
+    "password": "Test@12345",
+    "confirmPassword": "Test@123456"
+  }
+}
